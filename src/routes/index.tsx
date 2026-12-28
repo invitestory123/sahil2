@@ -15,24 +15,33 @@ import { invitation } from "@/config/invitation";
 
 const title = "Sahil & Linh’s - Wedding Invitation";
 const description =
-  "Come join us for two days of fun, laughter and love as we begin our new chapter in life!";
+  "Come join us for fun, laughter and love on 16th January 2027 as we begin our new chapter in life!";
+const ogImageAlt = "Sahil & Linh’s Wedding Invitation — 16th January 2027";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { title },
       { name: "description", content: description },
+      { name: "author", content: "InviteStory" },
+      { name: "theme-color", content: "#7B1E2B" },
+      { property: "og:type", content: "website" },
+      { property: "og:site_name", content: title },
+      { property: "og:locale", content: "en_IN" },
       { property: "og:title", content: title },
       { property: "og:description", content: description },
-      { property: "og:type", content: "website" },
       { property: "og:url", content: "/" },
       { property: "og:image", content: "/og-image.png" },
+      { property: "og:image:type", content: "image/png" },
       { property: "og:image:width", content: "1200" },
       { property: "og:image:height", content: "630" },
+      { property: "og:image:alt", content: ogImageAlt },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:site", content: "@invitestory.in" },
       { name: "twitter:title", content: title },
       { name: "twitter:description", content: description },
       { name: "twitter:image", content: "/og-image.png" },
+      { name: "twitter:image:alt", content: ogImageAlt },
     ],
     links: [{ rel: "canonical", href: "/" }],
     scripts: [

@@ -50,7 +50,7 @@ export const invitation = {
   },
 
   invitationNote:
-    "Two days of laughter, love, and celebration await. Come ready to dance, feast, and make memories with us! Your presence and warm blessings would mean the world to us as we begin this beautiful new journey together.",
+    "Come ready to dance, feast, and make memories with us! Your presence and warm blessings would mean the world to us as we begin this beautiful new journey together.",
 
   events: [
     {
